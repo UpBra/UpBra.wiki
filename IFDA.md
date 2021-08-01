@@ -1,4 +1,3 @@
-# IFDA
 In iOS 13 - you may directly access the advertising identifier without obtaining the users permission. The id that is obtained may or may not existing depending on the users system preferences. There are no options to prompt the user to re-enable access to the advertising identifier.
 
 In iOS 14:
