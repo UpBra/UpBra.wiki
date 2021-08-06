@@ -154,16 +154,16 @@ func configureWithThing(_ thing: String?) -> URL? {
 
 # File Structure
 In a typical file the following structure should be followed (some of these sections will be omitted if not necessary)
-	- Class definition
-		- public properties
-		- view lifecycle
-		- overrides
-		- public methods
-		- private properties / methods
-	- Constants
-		- Static properties
-		- Enums
-		- ViewModel definition
-	- View
-		- Custom UIView subclass
-	- Protocol implementations
+- Class definition
+	- public properties
+	- view lifecycle
+	- overrides
+	- public methods
+	- private properties / methods
+- Constants
+	- Static properties
+	- Enums
+	- ViewModel definition
+- View
+	- Custom UIView subclass
+- Protocol implementations
