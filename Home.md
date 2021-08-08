@@ -1,6 +1,6 @@
-# Style
+## Style
 - [Style Guide](Style-Guide)
 - [File Structure](File-Structure)
 
-# Technologies
+## Technologies
 - [IDFA](IDFA)
