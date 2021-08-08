@@ -1,3 +1,4 @@
+```
 //
 // Foo.swift
 // Copyright
@@ -63,3 +64,4 @@ extension Foo: Protocol {
 	
 	func requiredProtocolMethod() { }
 }
+```
